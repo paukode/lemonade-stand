@@ -1,0 +1,10 @@
+{
+  "name": "lemonade-stand",
+  "version": "1.0.0",
+  "description": "Small lemonade stand storefront: static frontend plus a zero-dependency Node API.",
+  "private": true,
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test"
+  }
+}

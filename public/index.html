@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lemonade stand</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="page">
+    <header>
+      <img src="/img/logo.png" alt="Lemonade stand logo" width="48" height="48">
+      <div>
+        <h1>Lemonade stand</h1>
+        <p class="tagline">Fresh lemonade, honest prices.</p>
+      </div>
+    </header>
+    <main>
+      <section class="card menu">
+        <h2>Today's menu</h2>
+        <ul id="menu-list">
+          <li class="menu-loading">Loading menu…</li>
+        </ul>
+      </section>
+      <section class="card order">
+        <h2>Build your order</h2>
+        <div class="row">
+          <label for="cups">Cups</label>
+          <input id="cups" type="number" min="1" value="1">
+          <button id="add-btn">Add to order</button>
+        </div>
+        <div class="row">
+          <label for="coupon">Coupon</label>
+          <input id="coupon" type="text" placeholder="Try LEMON10">
+          <button id="apply-coupon">Apply</button>
+        </div>
+        <p id="coupon-msg" class="coupon-msg"></p>
+        <p id="total">Total: $0.00</p>
+        <ul id="order-list"></ul>
+      </section>
+    </main>
+    <footer>
+      <p>Open daily, rain or shine. Use code LEMON10 for 10% off.</p>
+    </footer>
+    <div class="promo-overlay"></div>
+  </div>
+  <script src="/app.js"></script>
+</body>
+</html>
