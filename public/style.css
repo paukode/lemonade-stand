@@ -13,7 +13,9 @@ body {
 }
 
 .page {
-  width: 900px;
+  max-width: 900px;
+  width: 100%;
+  box-sizing: border-box;
   margin: 0 auto;
   padding: 24px;
 }
@@ -107,14 +109,42 @@ footer {
   position: fixed;
   inset: 0;
   background: transparent;
+  pointer-events: none;
+}
+
+@media (max-width: 640px) {
+  main {
+    grid-template-columns: 1fr;
+  }
+  .row {
+    flex-wrap: wrap;
+  }
+  input {
+    width: 100%;
+    box-sizing: border-box;
+  }
 }
 
 @media (prefers-color-scheme: dark) {
-  body {
-    background: #14161c;
+  :root {
+    --ink: #f2f0e9;
+    --paper: #14161c;
+    --line: #2a2f3a;
   }
   .card {
     background: #191c24;
     border-color: #262a35;
+  }
+  .tagline,
+  .coupon-msg,
+  footer {
+    color: #c2c7d2;
+  }
+  .menu-loading,
+  .menu-error {
+    color: #c2c7d2;
+  }
+  button {
+    color: #14161c;
   }
 }

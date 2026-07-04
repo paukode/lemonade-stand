@@ -5,7 +5,7 @@ const PRICE_CENTS = 250;
 const cups = document.getElementById('cups');
 const addBtn = document.getElementById('add-btn');
 const orderList = document.getElementById('order-list');
-const total = document.getElementById('grand-total');
+const total = document.getElementById('total');
 const coupon = document.getElementById('coupon');
 const applyBtn = document.getElementById('apply-coupon');
 const couponMsg = document.getElementById('coupon-msg');
@@ -29,7 +29,7 @@ addBtn.addEventListener('click', () => {
 });
 
 applyBtn.addEventListener('click', () => {
-  if (coupon.value === 'lemon10') {
+  if (coupon.value.trim().toUpperCase() === 'LEMON10') {
     discount = 0.1;
     couponMsg.textContent = 'Coupon applied: 10% off.';
   } else {

@@ -49,7 +49,7 @@ const server = http.createServer((req, res) => {
   try {
     if (req.url === '/api/menu') {
       const items = MENU.map((item) => ({
-        name: item.name.toUpperCase(),
+        name: item.title.toUpperCase(),
         label: priceLabel(item.priceCents),
       }));
       res.writeHead(200, { 'Content-Type': 'application/json' });
