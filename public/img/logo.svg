@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 48 48" role="img" aria-labelledby="logo-title">
+  <title id="logo-title">Lemon</title>
+  <path fill="#4f7a36" d="M29.5 10.5c2.1-5.1 6.4-7.8 11.2-7.2-.3 5.1-4 8.5-10.2 9.2z"/>
+  <path fill="#f4c84a" stroke="#1f2430" stroke-width="2" d="M39.8 25.2c0 10-8.3 17.8-18.4 17.8C11.2 43 4 36.6 4 27.5 4 17.8 11.9 10 22.2 10c9.8 0 17.6 6.7 17.6 15.2z"/>
+  <path fill="none" stroke="#fff4b8" stroke-linecap="round" stroke-width="2" d="M12.1 21.7c1.7-3.7 5.3-6.2 9.8-6.2"/>
+</svg>
